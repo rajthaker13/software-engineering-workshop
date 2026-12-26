@@ -1,14 +1,41 @@
+# Expo, Metro and native builds
 node_modules/
 .expo/
 dist/
+web-build/
+android/.gradle/
+android/app/build/
+ios/build/
+ios/Pods/
+*.apk
+*.aab
+*.ipa
+*.orig.*
 npm-debug.*
+.DS_Store
+
+# Signing files and local configuration
 *.jks
+*.keystore
 *.p8
 *.p12
 *.key
+*.pem
 *.mobileprovision
-*.orig.*
-web-build/
+credentials.json
+local.properties
+.env
+.env.*
+!.env.example
 
-# macOS
-.DS_Store
+# Firebase projects and local emulators
+google-services.json
+GoogleService-Info.plist
+serviceAccount*.json
+*-firebase-adminsdk-*.json
+.firebase/
+firebase-debug*.log
+firestore-debug.log
+database-debug.log
+ui-debug.log
+firebase-export-*/
